@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aperture | Professional Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="navbar">
+
+        <div class="logo">
+            <span class="logo-dot"></span>
+            Aperture
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <button id="themeBtn" class="icon-btn">☾</button>
+
+    </header>
+
+
+    <!-- HERO -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <p class="small-title">CURATED VISUAL STORIES</p>
+
+            <h1>
+                See the world
+                <span>differently.</span>
+            </h1>
+
+            <p class="hero-text">
+                Explore a carefully curated collection of nature,
+                urban life, people and abstract photography.
+            </p>
+
+            <a href="#gallery" class="explore-btn">
+                Explore Gallery ↓
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- STATISTICS -->
+
+    <section class="stats">
+
+        <div class="stat">
+            <strong id="totalImages">0</strong>
+            <span>Images</span>
+        </div>
+
+        <div class="stat">
+            <strong>4</strong>
+            <span>Categories</span>
+        </div>
+
+        <div class="stat">
+            <strong id="favoriteCount">0</strong>
+            <span>Favorites</span>
+        </div>
+
+        <div class="stat">
+            <strong>100%</strong>
+            <span>Curated</span>
+        </div>
+
+    </section>
+
+
+    <!-- GALLERY -->
+
+    <main id="gallery">
+
+        <div class="gallery-heading">
+
+            <div>
+                <p class="section-label">OUR COLLECTION</p>
+
+                <h2>Featured Images</h2>
+            </div>
+
+            <p class="gallery-description">
+                Discover moments captured from different
+                perspectives.
+            </p>
+
+        </div>
+
+
+        <!-- TOOLBAR -->
+
+        <div class="toolbar">
+
+            <!-- SEARCH -->
+
+            <div class="search-box">
+
+                <span>⌕</span>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search images..."
+                >
+
+            </div>
+
+
+            <!-- FILTERS -->
+
+            <div class="filters">
+
+                <button
+                    class="filter active"
+                    data-category="all">
+                    All
+                </button>
+
+                <button
+                    class="filter"
+                    data-category="nature">
+                    Nature
+                </button>
+
+                <button
+                    class="filter"
+                    data-category="urban">
+                    Urban
+                </button>
+
+                <button
+                    class="filter"
+                    data-category="people">
+                    People
+                </button>
+
+                <button
+                    class="filter"
+                    data-category="abstract">
+                    Abstract
+                </button>
+
+                <button
+                    class="filter"
+                    data-category="favorites">
+                    ♥ Favorites
+                </button>
+
+            </div>
+
+
+            <!-- UPLOAD -->
+
+            <label class="upload-btn">
+
+                + Upload Image
+
+                <input
+                    type="file"
+                    id="imageUpload"
+                    accept="image/*"
+                    hidden
+                >
+
+            </label>
+
+        </div>
+
+
+        <!-- IMAGE COUNT -->
+
+        <div class="result-info">
+
+            Showing
+            <strong id="imageCount">0</strong>
+            images
+
+        </div>
+
+
+        <!-- GALLERY GRID -->
+
+        <div
+            class="gallery-grid"
+            id="galleryGrid">
+
+            <!-- IMAGE 1 -->
+
+            <article
+                class="gallery-item"
+                data-category="nature"
+                data-title="Ocean Horizon">
+
+                <img
+                    src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1200&q=85"
+                    alt="Ocean Horizon">
+
+                <div class="image-overlay">
+
+                    <div>
+                        <span>Nature</span>
+                        <h3>Ocean Horizon</h3>
+                    </div>
+
+                    <div class="image-actions">
+
+                        <button
+                            class="like-btn"
+                            title="Favorite">
+                            ♡
+                        </button>
+
+                        <button
+                            class="view-btn"
+                            title="View">
+                            ↗
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- IMAGE 2 -->
+
+            <article
+                class="gallery-item"
+                data-category="nature"
+                data-title="Mountain Lake">
+
+                <img
+                    src="https://images.unsplash.com/photo-1464278533981-50106e6176b1?auto=format&fit=crop&w=1200&q=85"
+                    alt="Mountain Lake">
+
+                <div class="image-overlay">
+
+                    <div>
+                        <span>Nature</span>
+                        <h3>Mountain Lake</h3>
+                    </div>
+
+                    <div class="image-actions">
+
+                        <button class="like-btn">♡</button>
+
+                        <button class="view-btn">↗</button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- IMAGE 3 -->
+
+            <article
+                class="gallery-item"
+                data-category="nature"
+                data-title="Wild Bloom">
+
+                <img
+                    src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=85"
+                    alt="Wild Bloom">
+
+                <div class="image-overlay">
+
+                    <div>
+                        <span>Nature</span>
+                        <h3>Wild Bloom</h3>
+                    </div>
+
+                    <div class="image-actions">
+
+                        <button class="like-btn">♡</button>
+
+                        <button class="view-btn">↗</button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- IMAGE 4 -->
+
+            <article
+                class="gallery-item"
+                data-category="urban"
+                data-title="Modern Architecture">
+
+                <img
+                    src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1200&q=85"
+                    alt="Modern Architecture">
+
+                <div class="image-overlay">
+
+                    <div>
+                        <span>Urban</span>
+                        <h3>Modern Architecture</h3>
+                    </div>
+
+                    <div class="image-actions">
+
+                        <button class="like-btn">♡</button>
+
+                        <button class="view-btn">↗</button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- IMAGE 5 -->
+
+            <article
+                class="gallery-item"
+                data-category="people"
+                data-title="Portrait">
+
+                <img
+                    src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1200&q=85"
+                    alt="Portrait">
+
+                <div class="image-overlay">
+
+                    <div>
+                        <span>People</span>
+                        <h3>Portrait</h3>
+                    </div>
+
+                    <div class="image-actions">
+
+                        <button class="like-btn">♡</button>
+
+                        <button class="view-btn">↗</button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- IMAGE 6 -->
+
+            <article
+                class="gallery-item"
+                data-category="urban"
+                data-title="Old Town">
+
+                <img
+                    
+    src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=1200&q=85"
+    alt="Old Town">
+
+                <div class="image-overlay">
+
+                    <div>
+                        <span>Urban</span>
+                        <h3>Old Town</h3>
+                    </div>
+
+                    <div class="image-actions">
+
+                        <button class="like-btn">♡</button>
+
+                        <button class="view-btn">↗</button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- IMAGE 7 -->
+
+            <article
+                class="gallery-item"
+                data-category="people"
+                data-title="Quiet Moment">
+
+                <img
+                    src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1200&q=85"
+                    alt="Quiet Moment">
+
+                <div class="image-overlay">
+
+                    <div>
+                        <span>People</span>
+                        <h3>Quiet Moment</h3>
+                    </div>
+
+                    <div class="image-actions">
+
+                        <button class="like-btn">♡</button>
+
+                        <button class="view-btn">↗</button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- IMAGE 8 -->
+
+            <article
+                class="gallery-item"
+                data-category="nature"
+                data-title="Into The Wild">
+
+                <img
+                    src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1200&q=85"
+                    alt="Into The Wild">
+
+                <div class="image-overlay">
+
+                    <div>
+                        <span>Nature</span>
+                        <h3>Into The Wild</h3>
+                    </div>
+
+                    <div class="image-actions">
+
+                        <button class="like-btn">♡</button>
+
+                        <button class="view-btn">↗</button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- IMAGE 9 -->
+
+            <article
+                class="gallery-item"
+                data-category="abstract"
+                data-title="Ocean Motion">
+
+                <img
+                    src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=1200&q=85"
+                    alt="Ocean Motion">
+
+                <div class="image-overlay">
+
+                    <div>
+                        <span>Abstract</span>
+                        <h3>Ocean Motion</h3>
+                    </div>
+
+                    <div class="image-actions">
+
+                        <button class="like-btn">♡</button>
+
+                        <button class="view-btn">↗</button>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+        </div>
+
+
+        <p id="noResults" class="no-results">
+            No images found.
+        </p>
+
+    </main>
+
+
+    <!-- ABOUT -->
+
+    <section
+        class="about"
+        id="about">
+
+        <p class="section-label">
+            ABOUT APERTURE
+        </p>
+
+        <h2>
+            Photography is the art<br>
+            of noticing.
+        </h2>
+
+        <p>
+            Aperture is a modern digital gallery created
+            to celebrate beautiful moments, interesting
+            places and unique perspectives.
+        </p>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div class="footer-logo">
+            Aperture
+        </div>
+
+        <p>
+            © 2026 Aperture Gallery
+        </p>
+
+        <p>
+            Designed with HTML • CSS • JavaScript
+        </p>
+
+    </footer>
+
+
+    <!-- LIGHTBOX -->
+
+    <div
+        id="lightbox"
+        class="lightbox">
+
+        <button
+            id="closeLightbox"
+            class="close-btn">
+            ×
+        </button>
+
+
+        <button
+            id="previousBtn"
+            class="navigation-btn previous">
+            ‹
+        </button>
+
+
+        <div class="lightbox-content">
+
+            <img
+                id="lightboxImage"
+                src=""
+                alt="">
+
+            <div class="lightbox-bottom">
+
+                <div>
+
+                    <span id="lightboxCategory">
+                        Nature
+                    </span>
+
+                    <h3 id="lightboxTitle">
+                        Image
+                    </h3>
+
+                </div>
+
+                <button
+                    id="downloadBtn"
+                    class="download-btn">
+                    ↓ Download
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <button
+            id="nextBtn"
+            class="navigation-btn next">
+            ›
+        </button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
